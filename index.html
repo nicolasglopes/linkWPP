@@ -1,0 +1,16 @@
+<h1>Gerador de Link</h1>
+
+<input type="text" id="numero" placeholder="numero">
+
+<button onclick="Gerar()">Gerar</button>
+
+<div id="link"></div>
+
+<script>
+    function gerar (){
+        let numero = document.getElementById ('numero').value
+        let link = document.getElementById ('link')
+
+        link.innerHTML = 'https://wa.me/'+numero
+    }
+</script>
